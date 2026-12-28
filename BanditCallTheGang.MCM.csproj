@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Optional MCM settings page. Build AFTER the main DLL:
+      dotnet build BanditCallTheGang.csproj -c Release -p:GameFolder="..."
+      dotnet build BanditCallTheGang.MCM.csproj -c Release -p:GameFolder="..."
+    Both DLLs go to Modules\BanditCallTheGang\bin\Win64_Shipping_Client.
+    This DLL is NOT listed in SubModule.xml: the mod loads it itself, only when MCM is enabled.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>BanditCallTheGang.MCM</AssemblyName>
+    <RootNamespace>BanditCallTheGang.Mcm</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <Optimize>true</Optimize>
+    <OutputPath>out\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <BaseIntermediateOutputPath>obj-mcm\</BaseIntermediateOutputPath>
+
+    <GameFolder Condition="'$(GameFolder)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Mount &amp; Blade II Bannerlord</GameFolder>
+    <GameBin>$(GameFolder)\bin\Win64_Shipping_Client</GameBin>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="src-mcm\**\*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <!-- MCM v5: compile-time only; players install MCM separately -->
+    <PackageReference Include="Bannerlord.MCM" Version="5.12.3" PrivateAssets="all" IncludeAssets="compile" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="$(GameBin)\TaleWorlds.*.dll" Exclude="$(GameBin)\TaleWorlds.Native.dll" Private="false" />
+    <Reference Include="out\BanditCallTheGang.dll" Private="false" />
+  </ItemGroup>
+</Project>

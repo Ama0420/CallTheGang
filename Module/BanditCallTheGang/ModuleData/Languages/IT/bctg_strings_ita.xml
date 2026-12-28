@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Italiano" />
+  </tags>
+  <strings>
+    <string id="bctg_player_call" text="Avanti, chiama tutti i tuoi fratelli qui intorno. Vi sistemerò tutti in una volta!" />
+    <string id="bctg_att_yes" text="Te la sei cercata! Ragazzi, alle armi - tutti qui![if:convo_angry][ib:aggressive]" />
+    <string id="bctg_att_no" text="Eh... Nessuno dei nostri è nei paraggi. Ci siamo solo noi." />
+    <string id="bctg_att_refuse" text="Ho fischiato, ma non viene nessuno... Codardi! Va bene, ci siamo solo noi." />
+    <string id="bctg_ultimatum" text="Allora siete solo una manciata. Arrendetevi o morite!" />
+    <string id="bctg_def_yes" text="Non ti bastiamo? Ne avrai di più! Ragazzi, tutti qui![if:convo_angry][ib:aggressive]" />
+    <string id="bctg_def_no" text="Non ci serve nessun altro per sistemarti. Allora, paghi o no?" />
+    <string id="bctg_def_refuse" text="Bah, i ragazzi non verranno. Ti sistemeremo da soli. Allora, paghi o no?" />
+    <string id="bctg_msg_coming" text="Bande accorrono in aiuto dei banditi: {PARTIES} ({MEN} uomini)!" />
+    <string id="bctg_loaded" text="Call The Gang {VERSION} caricato" />
+    <string id="bctg_mcm_group" text="Generale" />
+    <string id="bctg_mcm_enabled" text='Battuta "Chiama i tuoi fratelli"' />
+    <string id="bctg_mcm_enabled_hint" text='Aggiunge ai dialoghi con i banditi sulla mappa la battuta "Avanti, chiama tutti i tuoi fratelli...". Predefinito: attivo.' />
+    <string id="bctg_mcm_all" text="Chiama i banditi di tutte le fazioni" />
+    <string id="bctg_mcm_all_hint" text="Attivo: arrivano predoni, banditi delle foreste, delle montagne, delle steppe e del deserto, predoni del mare e disertori. Disattivo: solo i banditi della stessa fazione dei tuoi interlocutori. Predefinito: attivo." />
+    <string id="bctg_mcm_parties" text="Max bande per chiamata" />
+    <string id="bctg_mcm_parties_hint" text="Quanti gruppi di banditi vicini possono unirsi a una battaglia, prima i più vicini. Da 1 a 20. Predefinito: 10." />
+    <string id="bctg_mcm_radius" text="Raggio di raduno (× raggio visivo)" />
+    <string id="bctg_mcm_radius_hint" text="Fin dove arriva la chiamata. 1.0 = quanto vede il tuo gruppo sulla mappa, 0.5 = la metà, 3.0 = il triplo. Predefinito: 1.0." />
+    <string id="bctg_mcm_min" text="Dimensione minima della banda (uomini)" />
+    <string id="bctg_mcm_min_hint" text="Le bande con meno uomini in salute di questo numero ignorano la chiamata. 1 = vengono tutte. Da 1 a 100. Predefinito: 1." />
+    <string id="bctg_mcm_chance" text="Probabilità che le bande vengano (%)" />
+    <string id="bctg_mcm_chance_hint" text="Quanto è probabile che rispondano alla chiamata. 100 = sempre. Se fallisce, i banditi dicono che non viene nessuno. Predefinito: 100." />
+    <string id="bctg_mcm_group_extra" text="Extra" />
+    <string id="bctg_mcm_msg" text="Messaggio sui rinforzi" />
+    <string id="bctg_mcm_msg_hint" text="Mostra sullo schermo quante bande e quanti uomini arrivano. Predefinito: attivo." />
+    <string id="bctg_mcm_hide" text="Mostra la battuta solo se c'è qualcuno da chiamare" />
+    <string id="bctg_mcm_hide_hint" text="Attivo: la battuta appare solo quando ci sono bande abbastanza vicine da venire. Disattivo: la battuta c'è sempre, e i banditi rispondono che nessuno dei loro è nei paraggi. Predefinito: disattivo." />
+    <string id="bctg_mcm_sea" text="Pirati in mare (War Sails)" />
+    <string id="bctg_mcm_sea_hint" text="Richiede il DLC War Sails. Quando incontri pirati in mare, le navi pirata vicine si uniscono alla battaglia navale. Disattivo: in mare la battuta non c'è. Predefinito: attivo." />
+  </strings>
+</base>

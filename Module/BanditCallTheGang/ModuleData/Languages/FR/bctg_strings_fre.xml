@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Français" />
+  </tags>
+  <strings>
+    <string id="bctg_player_call" text="Allez, appelle tous tes frères des environs. Je vais m'occuper de vous tous d'un coup !" />
+    <string id="bctg_att_yes" text="Tu l'auras voulu ! Les gars, aux armes - tout le monde ici ![if:convo_angry][ib:aggressive]" />
+    <string id="bctg_att_no" text="Heh... Aucun des nôtres dans le coin. Il n'y a que nous." />
+    <string id="bctg_att_refuse" text="J'ai sifflé, mais personne ne vient... Les lâches ! Bon, il n'y a que nous." />
+    <string id="bctg_ultimatum" text="Alors vous n'êtes qu'une poignée. Rendez-vous ou mourez !" />
+    <string id="bctg_def_yes" text="On ne te suffit pas ? Tu vas en avoir plus ! Les gars, tout le monde ici ![if:convo_angry][ib:aggressive]" />
+    <string id="bctg_def_no" text="On n'a besoin de personne pour s'occuper de toi. Alors, tu paies ou pas ?" />
+    <string id="bctg_def_refuse" text="Bah, les gars ne viendront pas. On va s'occuper de toi nous-mêmes. Alors, tu paies ou pas ?" />
+    <string id="bctg_msg_coming" text="Des bandes accourent pour aider les bandits : {PARTIES} ({MEN} hommes) !" />
+    <string id="bctg_loaded" text="Call The Gang {VERSION} chargé" />
+    <string id="bctg_mcm_group" text="Général" />
+    <string id="bctg_mcm_enabled" text="Réplique « Appelle tes frères »" />
+    <string id="bctg_mcm_enabled_hint" text="Ajoute aux dialogues avec les bandits sur la carte la réplique « Allez, appelle tous tes frères... ». Par défaut : activé." />
+    <string id="bctg_mcm_all" text="Appeler les bandits de toutes les factions" />
+    <string id="bctg_mcm_all_hint" text="Activé : pillards, bandits des forêts, des montagnes, des steppes et du désert, pillards des mers et déserteurs viennent tous. Désactivé : seulement les bandits de la même faction que tes interlocuteurs. Par défaut : activé." />
+    <string id="bctg_mcm_parties" text="Bandes max. par appel" />
+    <string id="bctg_mcm_parties_hint" text="Combien de groupes de bandits proches peuvent rejoindre une même bataille, les plus proches d'abord. De 1 à 20. Par défaut : 10." />
+    <string id="bctg_mcm_radius" text="Rayon de rassemblement (× champ de vision)" />
+    <string id="bctg_mcm_radius_hint" text="Jusqu'où porte l'appel. 1.0 = aussi loin que ton groupe voit sur la carte, 0.5 = deux fois moins, 3.0 = trois fois plus loin. Par défaut : 1.0." />
+    <string id="bctg_mcm_min" text="Taille minimale d'une bande (hommes)" />
+    <string id="bctg_mcm_min_hint" text="Les bandes qui ont moins d'hommes valides que ce nombre ignorent l'appel. 1 = toutes viennent. De 1 à 100. Par défaut : 1." />
+    <string id="bctg_mcm_chance" text="Chance que les bandes viennent (%)" />
+    <string id="bctg_mcm_chance_hint" text="Probabilité que l'appel soit entendu. 100 = toujours. En cas d'échec, les bandits disent que personne ne vient. Par défaut : 100." />
+    <string id="bctg_mcm_group_extra" text="Options supplémentaires" />
+    <string id="bctg_mcm_msg" text="Message de renforts" />
+    <string id="bctg_mcm_msg_hint" text="Affiche à l'écran combien de bandes et d'hommes arrivent. Par défaut : activé." />
+    <string id="bctg_mcm_hide" text="Afficher la réplique seulement s'il y a quelqu'un à appeler" />
+    <string id="bctg_mcm_hide_hint" text="Activé : la réplique n'apparaît que si des bandes sont assez proches pour venir. Désactivé : la réplique est toujours là, et les bandits répondent qu'aucun des leurs n'est dans le coin. Par défaut : désactivé." />
+    <string id="bctg_mcm_sea" text="Pirates en mer (War Sails)" />
+    <string id="bctg_mcm_sea_hint" text="Nécessite le DLC War Sails. Quand tu rencontres des pirates en mer, les navires pirates proches rejoignent la bataille navale. Désactivé : pas de réplique en mer. Par défaut : activé." />
+  </strings>
+</base>

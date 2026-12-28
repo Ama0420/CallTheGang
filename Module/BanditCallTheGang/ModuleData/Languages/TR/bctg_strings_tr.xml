@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Türkçe" />
+  </tags>
+  <strings>
+    <string id="bctg_player_call" text="Hadi, buralardaki bütün kardeşlerini çağır. Hepinizin işini tek seferde bitireceğim!" />
+    <string id="bctg_att_yes" text="Kendin istedin! Çocuklar, silah başına - herkes buraya![if:convo_angry][ib:aggressive]" />
+    <string id="bctg_att_no" text="Heh... Bizimkilerden kimse yok buralarda. Sadece biziz." />
+    <string id="bctg_att_refuse" text="Islık çaldım ama kimse gelmiyor... Korkaklar! Peki, sadece biziz." />
+    <string id="bctg_ultimatum" text="Demek bir avuç kişisiniz. Teslim olun ya da ölün!" />
+    <string id="bctg_def_yes" text="Az mı geldik? Daha fazlası geliyor! Çocuklar, herkes buraya![if:convo_angry][ib:aggressive]" />
+    <string id="bctg_def_no" text="Seninle başa çıkmak için kimseye ihtiyacımız yok. Eee, ödeyecek misin, ödemeyecek misin?" />
+    <string id="bctg_def_refuse" text="Tüh, çocuklar gelmeyecek. Seni kendimiz hallederiz. Eee, ödeyecek misin, ödemeyecek misin?" />
+    <string id="bctg_msg_coming" text="Haydutlara yardıma koşan çeteler: {PARTIES} ({MEN} kişi)!" />
+    <string id="bctg_loaded" text="Call The Gang {VERSION} yüklendi" />
+    <string id="bctg_mcm_group" text="Genel" />
+    <string id="bctg_mcm_enabled" text='"Kardeşlerini çağır" repliği' />
+    <string id="bctg_mcm_enabled_hint" text='Haritadaki haydutlarla konuşmaya "Hadi, buralardaki bütün kardeşlerini çağır..." repliğini ekler. Varsayılan: açık.' />
+    <string id="bctg_mcm_all" text="Tüm haydut gruplarını çağır" />
+    <string id="bctg_mcm_all_hint" text="Açık: yağmacılar, orman, dağ, bozkır ve çöl haydutları, deniz akıncıları ve kaçaklar gelir. Kapalı: sadece konuştuğun haydutlarla aynı gruptan olanlar gelir. Varsayılan: açık." />
+    <string id="bctg_mcm_parties" text="Gelebilecek en fazla çete" />
+    <string id="bctg_mcm_parties_hint" text="Yakındaki kaç haydut grubunun tek bir savaşa katılabileceği (önce en yakınlar). 1 ile 20 arası. Varsayılan: 10." />
+    <string id="bctg_mcm_radius" text="Toplanma yarıçapı (× görüş mesafesi)" />
+    <string id="bctg_mcm_radius_hint" text="Çağrının ne kadar uzağa ulaştığı. 1.0 = birliğinin haritada gördüğü kadar, 0.5 = bunun yarısı, 3.0 = üç katı. Varsayılan: 1.0." />
+    <string id="bctg_mcm_min" text="En küçük çete boyutu (kişi)" />
+    <string id="bctg_mcm_min_hint" text="Sağlıklı adam sayısı bundan az olan çeteler çağrıya gelmez. 1 = hepsi gelir. 1 ile 100 arası. Varsayılan: 1." />
+    <string id="bctg_mcm_chance" text="Çetelerin gelme şansı (%)" />
+    <string id="bctg_mcm_chance_hint" text="Çağrıya cevap verilme olasılığı. 100 = her zaman. Tutmazsa haydutlar kimsenin gelmediğini söyler. Varsayılan: 100." />
+    <string id="bctg_mcm_group_extra" text="Ek ayarlar" />
+    <string id="bctg_mcm_msg" text="Takviye mesajı" />
+    <string id="bctg_mcm_msg_hint" text="Kaç çete ve kaç kişinin geldiğini ekranda gösterir. Varsayılan: açık." />
+    <string id="bctg_mcm_hide" text="Repliği sadece çağrılacak biri varsa göster" />
+    <string id="bctg_mcm_hide_hint" text="Açık: replik sadece yakında gelebilecek çeteler varken görünür. Kapalı: replik her zaman vardır; çağrılacak kimse yoksa haydutlar yakında kendilerinden kimse olmadığını söyler. Varsayılan: kapalı." />
+    <string id="bctg_mcm_sea" text="Denizde korsanlar (War Sails)" />
+    <string id="bctg_mcm_sea_hint" text="War Sails DLC gerekir. Denizde korsanlarla karşılaştığında yakındaki korsan gemileri deniz savaşına katılır. Kapalı: denizde replik görünmez. Varsayılan: açık." />
+  </strings>
+</base>

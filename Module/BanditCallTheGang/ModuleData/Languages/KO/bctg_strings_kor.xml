@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="한국어" />
+  </tags>
+  <strings>
+    <string id="bctg_player_call" text="자, 이 근처에 있는 네 형제들을 전부 불러 봐. 한꺼번에 다 처리해 주지!" />
+    <string id="bctg_att_yes" text="자초한 일이다! 얘들아, 무기를 들어라 - 전부 이리 와![if:convo_angry][ib:aggressive]" />
+    <string id="bctg_att_no" text="헤... 근처에 우리 패거리는 없어. 우리뿐이야." />
+    <string id="bctg_att_refuse" text="휘파람을 불었는데 아무도 안 와... 겁쟁이들! 좋아, 우리끼리 한다." />
+    <string id="bctg_ultimatum" text="그럼 너희는 고작 한 줌이로군. 항복하든지, 죽든지 해라!" />
+    <string id="bctg_def_yes" text="우리로는 부족하냐? 더 불러 주지! 얘들아, 전부 이리 와![if:convo_angry][ib:aggressive]" />
+    <string id="bctg_def_no" text="너 하나 처리하는 데 도움은 필요 없어. 그래서 - 낼 거야, 말 거야?" />
+    <string id="bctg_def_refuse" text="쳇, 녀석들은 안 올 거다. 우리끼리 너를 처리하지. 그래서 - 낼 거야, 말 거야?" />
+    <string id="bctg_msg_coming" text="도적을 돕기 위해 {PARTIES}개 무리({MEN}명)가 달려오고 있습니다!" />
+    <string id="bctg_loaded" text="Call The Gang {VERSION} 로드 완료" />
+    <string id="bctg_mcm_group" text="일반" />
+    <string id="bctg_mcm_enabled" text="'형제들을 불러' 대사" />
+    <string id="bctg_mcm_enabled_hint" text="지도에서 도적과 대화할 때 '자, 이 근처에 있는 네 형제들을 전부 불러 봐...' 대사를 추가합니다. 기본값: 켜기." />
+    <string id="bctg_mcm_all" text="모든 세력의 도적 부르기" />
+    <string id="bctg_mcm_all_hint" text="켜기: 약탈자, 숲 도적, 산적, 초원 도적, 사막 도적, 바다 약탈자, 탈영병이 모두 옵니다. 끄기: 대화 중인 도적과 같은 세력의 도적만 옵니다. 기본값: 켜기." />
+    <string id="bctg_mcm_parties" text="합류할 수 있는 최대 무리 수" />
+    <string id="bctg_mcm_parties_hint" text="근처의 도적 부대가 한 전투에 최대 몇 개까지 합류할 수 있는지 (가까운 순). 1~20. 기본값: 10." />
+    <string id="bctg_mcm_radius" text="소집 반경 (x 시야 범위)" />
+    <string id="bctg_mcm_radius_hint" text="부르는 소리가 닿는 거리. 1.0 = 부대가 지도에서 볼 수 있는 범위, 0.5 = 그 절반, 3.0 = 세 배. 기본값: 1.0." />
+    <string id="bctg_mcm_min" text="무리 최소 인원 (명)" />
+    <string id="bctg_mcm_min_hint" text="건강한 인원이 이 숫자보다 적은 무리는 부름에 응하지 않습니다. 1 = 모두 옵니다. 1~100. 기본값: 1." />
+    <string id="bctg_mcm_chance" text="무리가 올 확률 (%)" />
+    <string id="bctg_mcm_chance_hint" text="부름에 응할 확률. 100 = 항상. 실패하면 도적이 아무도 오지 않는다고 말합니다. 기본값: 100." />
+    <string id="bctg_mcm_group_extra" text="추가 설정" />
+    <string id="bctg_mcm_msg" text="지원군 메시지" />
+    <string id="bctg_mcm_msg_hint" text="몇 개 무리와 몇 명이 오는지 화면에 보여 줍니다. 기본값: 켜기." />
+    <string id="bctg_mcm_hide" text="부를 상대가 있을 때만 대사 표시" />
+    <string id="bctg_mcm_hide_hint" text="켜기: 올 수 있는 무리가 근처에 있을 때만 대사가 나타납니다. 끄기: 대사는 항상 있고, 부를 상대가 없으면 도적이 근처에 자기 패거리가 없다고 대답합니다. 기본값: 끄기." />
+    <string id="bctg_mcm_sea" text="바다의 해적 (War Sails)" />
+    <string id="bctg_mcm_sea_hint" text="War Sails DLC가 필요합니다. 바다에서 해적을 만나면 근처의 해적선이 해전에 합류합니다. 끄기: 바다에서는 대사가 나오지 않습니다. 기본값: 켜기." />
+  </strings>
+</base>

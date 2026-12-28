@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="日本語" />
+  </tags>
+  <strings>
+    <string id="bctg_player_call" text="さあ、この辺りの仲間を全員呼んでこい。まとめて片付けてやる！" />
+    <string id="bctg_att_yes" text="お望みどおりにしてやる！野郎ども、武器を取れ――全員集まれ！[if:convo_angry][ib:aggressive]" />
+    <string id="bctg_att_no" text="へっ……この辺りに仲間はいねえ。俺たちだけだ。" />
+    <string id="bctg_att_refuse" text="口笛を吹いたが、誰も来ねえ……腰抜けどもめ！いいさ、俺たちだけでやる。" />
+    <string id="bctg_ultimatum" text="なら、お前らはほんの一握りってわけだ。降伏するか、死ぬかだ！" />
+    <string id="bctg_def_yes" text="俺たちじゃ足りねえってか？なら増やしてやる！野郎ども、全員集まれ！[if:convo_angry][ib:aggressive]" />
+    <string id="bctg_def_no" text="お前ごときに助けはいらねえ、俺たちだけで十分だ。で――払うのか、払わねえのか？" />
+    <string id="bctg_def_refuse" text="ちっ、野郎どもは来ねえ。俺たちだけで片付けてやる。で――払うのか、払わねえのか？" />
+    <string id="bctg_msg_coming" text="盗賊の加勢に{PARTIES}組の一味（{MEN}人）が駆けつけている！" />
+    <string id="bctg_loaded" text="Call The Gang {VERSION} 読み込み完了" />
+    <string id="bctg_mcm_group" text="全般" />
+    <string id="bctg_mcm_enabled" text="「仲間を呼べ」のセリフ" />
+    <string id="bctg_mcm_enabled_hint" text="マップ上の盗賊との会話に「さあ、この辺りの仲間を全員呼んでこい……」のセリフを追加します。初期値：オン。" />
+    <string id="bctg_mcm_all" text="すべての勢力の盗賊を呼ぶ" />
+    <string id="bctg_mcm_all_hint" text="オン：略奪者、森の盗賊、山賊、草原の盗賊、砂漠の盗賊、海の略奪者、脱走兵が全員来ます。オフ：話している盗賊と同じ勢力の盗賊のみ。初期値：オン。" />
+    <string id="bctg_mcm_parties" text="駆けつける一味の最大数" />
+    <string id="bctg_mcm_parties_hint" text="近くの盗賊部隊が1つの戦闘に何部隊まで参加できるか（近い順）。1から20まで。初期値：10。" />
+    <string id="bctg_mcm_radius" text="呼び集める範囲（x 視界）" />
+    <string id="bctg_mcm_radius_hint" text="呼び声が届く距離。1.0 = 部隊がマップ上で見える範囲、0.5 = その半分、3.0 = 3倍。初期値：1.0。" />
+    <string id="bctg_mcm_min" text="一味の最小人数" />
+    <string id="bctg_mcm_min_hint" text="健康な人数がこれより少ない一味は呼び声に応じません。1 = すべて来ます。1から100まで。初期値：1。" />
+    <string id="bctg_mcm_chance" text="一味が駆けつける確率（%）" />
+    <string id="bctg_mcm_chance_hint" text="呼び声に応じる確率。100 = 必ず。失敗すると、盗賊は誰も来ないと言います。初期値：100。" />
+    <string id="bctg_mcm_group_extra" text="追加設定" />
+    <string id="bctg_mcm_msg" text="援軍メッセージ" />
+    <string id="bctg_mcm_msg_hint" text="何組の一味と何人が駆けつけるかを画面に表示します。初期値：オン。" />
+    <string id="bctg_mcm_hide" text="呼べる相手がいるときだけセリフを表示" />
+    <string id="bctg_mcm_hide_hint" text="オン：駆けつけられる一味が近くにいるときだけセリフが表示されます。オフ：セリフは常に表示され、呼べる相手がいないと盗賊は近くに仲間はいないと答えます。初期値：オフ。" />
+    <string id="bctg_mcm_sea" text="海上の海賊（War Sails）" />
+    <string id="bctg_mcm_sea_hint" text="War Sails DLC が必要です。海上で海賊に出会うと、近くの海賊船が海戦に加わります。オフ：海上ではセリフが表示されません。初期値：オン。" />
+  </strings>
+</base>

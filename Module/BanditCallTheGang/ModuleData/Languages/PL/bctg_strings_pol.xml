@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Polski" />
+  </tags>
+  <strings>
+    <string id="bctg_player_call" text="No dalej, zawołaj wszystkich swoich braci z okolicy. Rozprawię się z wami wszystkimi naraz!" />
+    <string id="bctg_att_yes" text="{?PLAYER.GENDER}Sama się prosiłaś{?}Sam się prosiłeś{\?}! Chłopaki, do broni - wszyscy tutaj![if:convo_angry][ib:aggressive]" />
+    <string id="bctg_att_no" text="Heh... Nikogo z naszych nie ma w pobliżu. Tylko my." />
+    <string id="bctg_att_refuse" text="Gwizdnąłem, ale nikt nie idzie... Tchórze! Dobra, czyli tylko my." />
+    <string id="bctg_ultimatum" text="Czyli jest was tylko garstka. Poddajcie się albo zgińcie!" />
+    <string id="bctg_def_yes" text="Mało ci nas? Będzie więcej! Chłopaki, wszyscy tutaj![if:convo_angry][ib:aggressive]" />
+    <string id="bctg_def_no" text="Nie potrzebujemy pomocy, żeby się z tobą rozprawić. No więc - zapłacisz czy nie?" />
+    <string id="bctg_def_refuse" text="Phi, chłopaki nie przyjdą. Sami się z tobą rozprawimy. No więc - zapłacisz czy nie?" />
+    <string id="bctg_msg_coming" text="Na pomoc bandytom biegną bandy: {PARTIES} ({MEN} ludzi)!" />
+    <string id="bctg_loaded" text="Call The Gang {VERSION} załadowany" />
+    <string id="bctg_mcm_group" text="Główne" />
+    <string id="bctg_mcm_enabled" text='Kwestia "Zawołaj braci"' />
+    <string id="bctg_mcm_enabled_hint" text='Dodaje do rozmowy z bandytami na mapie kwestię "No dalej, zawołaj wszystkich swoich braci...". Domyślnie: wł.' />
+    <string id="bctg_mcm_all" text="Wzywaj bandytów wszystkich frakcji" />
+    <string id="bctg_mcm_all_hint" text="Wł.: przyjdą szabrownicy, bandyci leśni, górscy, stepowi i pustynni, morscy najeźdźcy oraz dezerterzy. Wył.: tylko bandyci z tej samej frakcji co twoi rozmówcy. Domyślnie: wł." />
+    <string id="bctg_mcm_parties" text="Ile band może przyjść" />
+    <string id="bctg_mcm_parties_hint" text="Ile pobliskich oddziałów bandytów może dołączyć do jednej bitwy (najpierw najbliższe). Od 1 do 20. Domyślnie: 10." />
+    <string id="bctg_mcm_radius" text="Zasięg wezwania (× zasięg widzenia)" />
+    <string id="bctg_mcm_radius_hint" text="Jak daleko słychać wezwanie. 1.0 = tyle, ile twój oddział widzi na mapie, 0.5 = o połowę mniej, 3.0 = trzy razy dalej. Domyślnie: 1.0." />
+    <string id="bctg_mcm_min" text="Minimalna wielkość bandy (ludzi)" />
+    <string id="bctg_mcm_min_hint" text="Bandy, które mają mniej zdrowych ludzi niż ta liczba, nie odpowiedzą na wezwanie. 1 = przychodzą wszystkie. Od 1 do 100. Domyślnie: 1." />
+    <string id="bctg_mcm_chance" text="Szansa, że bandy przyjdą (%)" />
+    <string id="bctg_mcm_chance_hint" text="Jak bardzo prawdopodobne jest, że ktoś odpowie na wezwanie. 100 = zawsze. Jeśli się nie uda, bandyci powiedzą, że nikt nie idzie. Domyślnie: 100." />
+    <string id="bctg_mcm_group_extra" text="Dodatkowe" />
+    <string id="bctg_mcm_msg" text="Komunikat o posiłkach" />
+    <string id="bctg_mcm_msg_hint" text="Pokazuje na ekranie, ile band i ludzi nadciąga. Domyślnie: wł." />
+    <string id="bctg_mcm_hide" text="Pokazuj kwestię, tylko gdy jest kogo wezwać" />
+    <string id="bctg_mcm_hide_hint" text="Wł.: kwestia pojawia się tylko wtedy, gdy w pobliżu są bandy, które mogą przyjść. Wył.: kwestia jest zawsze, a gdy nie ma kogo wezwać, bandyci odpowiedzą, że nikogo z nich nie ma w pobliżu. Domyślnie: wył." />
+    <string id="bctg_mcm_sea" text="Piraci na morzu (War Sails)" />
+    <string id="bctg_mcm_sea_hint" text="Wymaga DLC War Sails. Gdy spotkasz piratów na morzu, pobliskie pirackie okręty dołączą do bitwy morskiej. Wył.: na morzu kwestii nie ma. Domyślnie: wł." />
+  </strings>
+</base>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Deutsch" />
+  </tags>
+  <strings>
+    <string id="bctg_player_call" text="Na los, ruf all deine Brüder aus der Gegend. Ich erledige euch alle auf einmal!" />
+    <string id="bctg_att_yes" text="Du hast es so gewollt! Jungs, zu den Waffen - alle hierher![if:convo_angry][ib:aggressive]" />
+    <string id="bctg_att_no" text="Heh... Von unseren Leuten ist keiner in der Nähe. Nur wir." />
+    <string id="bctg_att_refuse" text="Ich hab gepfiffen, aber keiner kommt... Feiglinge! Na gut, dann eben nur wir." />
+    <string id="bctg_ultimatum" text="Ihr seid also nur eine Handvoll. Ergebt euch oder sterbt!" />
+    <string id="bctg_def_yes" text="Sind wir dir nicht genug? Du kriegst mehr! Jungs, alle hierher![if:convo_angry][ib:aggressive]" />
+    <string id="bctg_def_no" text="Wir brauchen keine Hilfe, um mit dir fertigzuwerden. Also - zahlst du oder nicht?" />
+    <string id="bctg_def_refuse" text="Pah, die Jungs kommen nicht. Wir erledigen dich selbst. Also - zahlst du oder nicht?" />
+    <string id="bctg_msg_coming" text="Banden eilen den Banditen zu Hilfe: {PARTIES} ({MEN} Mann)!" />
+    <string id="bctg_loaded" text="Call The Gang {VERSION} geladen" />
+    <string id="bctg_mcm_group" text="Allgemein" />
+    <string id="bctg_mcm_enabled" text='Zeile "Ruf deine Brüder"' />
+    <string id="bctg_mcm_enabled_hint" text='Fügt Gesprächen mit Banditen auf der Karte die Zeile "Na los, ruf all deine Brüder..." hinzu. Standard: an.' />
+    <string id="bctg_mcm_all" text="Banditen aller Fraktionen rufen" />
+    <string id="bctg_mcm_all_hint" text="An: Plünderer, Wald-, Berg-, Steppen- und Wüstenbanditen, Seeräuber und Deserteure kommen alle. Aus: nur Banditen derselben Fraktion wie deine Gesprächspartner. Standard: an." />
+    <string id="bctg_mcm_parties" text="Max. Banden pro Ruf" />
+    <string id="bctg_mcm_parties_hint" text="Wie viele Banditentrupps aus der Nähe einer Schlacht beitreten können, die nächsten zuerst. 1 bis 20. Standard: 10." />
+    <string id="bctg_mcm_radius" text="Sammelradius (× Sichtweite)" />
+    <string id="bctg_mcm_radius_hint" text="Wie weit der Ruf reicht. 1.0 = so weit, wie dein Trupp auf der Karte sieht, 0.5 = halb so weit, 3.0 = dreimal so weit. Standard: 1.0." />
+    <string id="bctg_mcm_min" text="Mindestgröße einer Bande (Mann)" />
+    <string id="bctg_mcm_min_hint" text="Banden mit weniger gesunden Männern folgen dem Ruf nicht. 1 = alle kommen. 1 bis 100. Standard: 1." />
+    <string id="bctg_mcm_chance" text="Chance, dass die Banden kommen (%)" />
+    <string id="bctg_mcm_chance_hint" text="Wie wahrscheinlich der Ruf beantwortet wird. 100 = immer. Klappt es nicht, sagen die Banditen, dass niemand kommt. Standard: 100." />
+    <string id="bctg_mcm_group_extra" text="Extras" />
+    <string id="bctg_mcm_msg" text="Nachricht über Verstärkung" />
+    <string id="bctg_mcm_msg_hint" text="Zeigt auf dem Bildschirm, wie viele Banden und Männer kommen. Standard: an." />
+    <string id="bctg_mcm_hide" text="Zeile nur zeigen, wenn jemand zum Rufen da ist" />
+    <string id="bctg_mcm_hide_hint" text="An: Die Zeile erscheint nur, wenn Banden nah genug sind, um zu kommen. Aus: Die Zeile ist immer da, und die Banditen antworten, dass keiner von ihnen in der Nähe ist. Standard: aus." />
+    <string id="bctg_mcm_sea" text="Piraten auf See (War Sails)" />
+    <string id="bctg_mcm_sea_hint" text="Benötigt den DLC War Sails. Triffst du auf See Piraten, schließen sich Piratenschiffe in der Nähe der Seeschlacht an. Aus: Auf See gibt es die Zeile nicht. Standard: an." />
+  </strings>
+</base>

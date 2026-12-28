@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="简体中文" />
+  </tags>
+  <strings>
+    <string id="bctg_player_call" text="来吧，把附近你所有的兄弟都叫来。我一次把你们全收拾了！" />
+    <string id="bctg_att_yes" text="你自找的！兄弟们，抄家伙——都过来！[if:convo_angry][ib:aggressive]" />
+    <string id="bctg_att_no" text="嘿……附近没有我们的人。就我们几个。" />
+    <string id="bctg_att_refuse" text="我吹了口哨，可一个人也没来……一群胆小鬼！行吧，就我们几个。" />
+    <string id="bctg_ultimatum" text="原来你们就这么几个人。投降，或者去死！" />
+    <string id="bctg_def_yes" text="嫌我们人少？那就再来点！兄弟们，都过来！[if:convo_angry][ib:aggressive]" />
+    <string id="bctg_def_no" text="对付你用不着帮手，我们自己就够了。说吧——你到底给不给钱？" />
+    <string id="bctg_def_refuse" text="呸，兄弟们不来了。我们自己收拾你。说吧——你到底给不给钱？" />
+    <string id="bctg_msg_coming" text="{PARTIES}伙强盗（共{MEN}人）正赶来助战！" />
+    <string id="bctg_loaded" text="Call The Gang {VERSION} 已加载" />
+    <string id="bctg_mcm_group" text="常规" />
+    <string id="bctg_mcm_enabled" text="“叫你的兄弟来”台词" />
+    <string id="bctg_mcm_enabled_hint" text="在地图上与强盗对话时加入台词“来吧，把附近你所有的兄弟都叫来……”。默认：开启。" />
+    <string id="bctg_mcm_all" text="召集所有派系的强盗" />
+    <string id="bctg_mcm_all_hint" text="开启：劫掠者、森林强盗、山地强盗、草原强盗、沙漠强盗、海寇和逃兵都会赶来。关闭：只召集与你对话的强盗同一派系的强盗。默认：开启。" />
+    <string id="bctg_mcm_parties" text="最多赶来的团伙数" />
+    <string id="bctg_mcm_parties_hint" text="附近最多可以有多少支强盗队伍加入同一场战斗（距离近的优先）。1 到 20。默认：10。" />
+    <string id="bctg_mcm_radius" text="召集半径（× 视野范围）" />
+    <string id="bctg_mcm_radius_hint" text="召唤能传多远。1.0 = 你的队伍在地图上能看到的范围，0.5 = 一半，3.0 = 三倍。默认：1.0。" />
+    <string id="bctg_mcm_min" text="团伙最少人数" />
+    <string id="bctg_mcm_min_hint" text="健康人数少于此数的团伙不会响应召唤。1 = 全部都会来。1 到 100。默认：1。" />
+    <string id="bctg_mcm_chance" text="团伙赶来的几率（%）" />
+    <string id="bctg_mcm_chance_hint" text="召唤得到响应的可能性。100 = 总是。如果失败，强盗会说没人来。默认：100。" />
+    <string id="bctg_mcm_group_extra" text="附加选项" />
+    <string id="bctg_mcm_msg" text="援军消息" />
+    <string id="bctg_mcm_msg_hint" text="在屏幕上显示有多少伙强盗、多少人赶来。默认：开启。" />
+    <string id="bctg_mcm_hide" text="只有可召集时才显示台词" />
+    <string id="bctg_mcm_hide_hint" text="开启：只有附近有能赶来的团伙时才显示这句台词。关闭：台词一直显示，如果没人可叫，强盗会回答附近没有他们的人。默认：关闭。" />
+    <string id="bctg_mcm_sea" text="海上的海盗（War Sails）" />
+    <string id="bctg_mcm_sea_hint" text="需要 War Sails DLC。在海上遇到海盗时，附近的海盗船会加入海战。关闭：在海上不显示这句台词。默认：开启。" />
+  </strings>
+</base>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Português (BR)" />
+  </tags>
+  <strings>
+    <string id="bctg_player_call" text="Vai, chama todos os seus irmãos aqui da região. Vou dar conta de todos vocês de uma vez!" />
+    <string id="bctg_att_yes" text="Você pediu por isso! Rapazes, às armas - todo mundo aqui![if:convo_angry][ib:aggressive]" />
+    <string id="bctg_att_no" text="Heh... Nenhum dos nossos está por perto. Somos só nós." />
+    <string id="bctg_att_refuse" text="Eu assobiei, mas ninguém vem... Covardes! Tudo bem, somos só nós." />
+    <string id="bctg_ultimatum" text="Então vocês são só um punhado. Rendam-se ou morram!" />
+    <string id="bctg_def_yes" text="Somos poucos pra você? Vai ter mais! Rapazes, todo mundo aqui![if:convo_angry][ib:aggressive]" />
+    <string id="bctg_def_no" text="Não precisamos de mais ninguém pra lidar com você. E aí - vai pagar ou não?" />
+    <string id="bctg_def_refuse" text="Bah, os rapazes não vêm. A gente mesmo dá conta de você. E aí - vai pagar ou não?" />
+    <string id="bctg_msg_coming" text="Bandos correm para ajudar os bandidos: {PARTIES} ({MEN} homens)!" />
+    <string id="bctg_loaded" text="Call The Gang {VERSION} carregado" />
+    <string id="bctg_mcm_group" text="Geral" />
+    <string id="bctg_mcm_enabled" text='Fala "Chame seus irmãos"' />
+    <string id="bctg_mcm_enabled_hint" text='Adiciona às conversas com bandidos no mapa a fala "Vai, chama todos os seus irmãos...". Padrão: ligado.' />
+    <string id="bctg_mcm_all" text="Chamar bandidos de todas as facções" />
+    <string id="bctg_mcm_all_hint" text="Ligado: vêm saqueadores, bandidos da floresta, da montanha, da estepe e do deserto, invasores do mar e desertores. Desligado: só bandidos da mesma facção de quem fala com você. Padrão: ligado." />
+    <string id="bctg_mcm_parties" text="Máx. de bandos por chamado" />
+    <string id="bctg_mcm_parties_hint" text="Quantos grupos de bandidos próximos podem entrar em uma batalha, os mais próximos primeiro. De 1 a 20. Padrão: 10." />
+    <string id="bctg_mcm_radius" text="Raio de reunião (× alcance de visão)" />
+    <string id="bctg_mcm_radius_hint" text="Até onde o chamado chega. 1.0 = até onde seu grupo vê no mapa, 0.5 = metade disso, 3.0 = o triplo. Padrão: 1.0." />
+    <string id="bctg_mcm_min" text="Tamanho mínimo do bando (homens)" />
+    <string id="bctg_mcm_min_hint" text="Bandos com menos homens saudáveis que esse número ignoram o chamado. 1 = todos vêm. De 1 a 100. Padrão: 1." />
+    <string id="bctg_mcm_chance" text="Chance de os bandos virem (%)" />
+    <string id="bctg_mcm_chance_hint" text="Qual a chance de o chamado ser atendido. 100 = sempre. Se falhar, os bandidos dizem que ninguém vem. Padrão: 100." />
+    <string id="bctg_mcm_group_extra" text="Extras" />
+    <string id="bctg_mcm_msg" text="Mensagem de reforços" />
+    <string id="bctg_mcm_msg_hint" text="Mostra na tela quantos bandos e homens estão vindo. Padrão: ligado." />
+    <string id="bctg_mcm_hide" text="Mostrar a fala só se houver alguém para chamar" />
+    <string id="bctg_mcm_hide_hint" text="Ligado: a fala só aparece quando há bandos perto o bastante para vir. Desligado: a fala está sempre lá, e os bandidos respondem que nenhum dos seus está por perto. Padrão: desligado." />
+    <string id="bctg_mcm_sea" text="Piratas no mar (War Sails)" />
+    <string id="bctg_mcm_sea_hint" text="Requer a DLC War Sails. Quando você encontra piratas no mar, navios piratas próximos entram na batalha naval. Desligado: a fala não aparece no mar. Padrão: ligado." />
+  </strings>
+</base>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <!-- Call The Gang by Ama42O. Made with Claude. Copyright (c) 2026 Ama42O. See LICENSE.txt -->
+  <Name value="Call The Gang"/>
+  <Id value="BanditCallTheGang"/>
+  <Version value="v1.4.0"/>
+  <Url value="https://www.nexusmods.com/mountandblade2bannerlord/mods/14203"/>
+  <UpdateInfo value="NexusMods:14203"/>
+  <DefaultModule value="false"/>
+  <ModuleCategory value="Singleplayer"/>
+  <ModuleType value="Community"/>
+  <DependedModules>
+    <DependedModule Id="Native" DependentVersion="v1.3.0" Optional="false"/>
+    <DependedModule Id="SandBoxCore" DependentVersion="v1.3.0" Optional="false"/>
+    <DependedModule Id="Sandbox" DependentVersion="v1.3.0" Optional="false"/>
+    <DependedModule Id="Bannerlord.MBOptionScreen" DependentVersion="v5.12.3" Optional="true"/>
+  </DependedModules>
+  <!-- Community metadata (BLSE / BUTR Loader): load after these if present.
+       BanditCallTheGang.MCM.dll is NOT listed below on purpose: the mod loads it itself, only when MCM is enabled. -->
+  <DependedModuleMetadatas>
+    <DependedModuleMetadata id="Native" order="LoadBeforeThis" version="v1.3.0"/>
+    <DependedModuleMetadata id="SandBoxCore" order="LoadBeforeThis" version="v1.3.0"/>
+    <DependedModuleMetadata id="Sandbox" order="LoadBeforeThis" version="v1.3.0"/>
+    <DependedModuleMetadata id="Bannerlord.MBOptionScreen" order="LoadBeforeThis" version="v5.12.3" optional="true"/>
+  </DependedModuleMetadatas>
+  <SubModules>
+    <SubModule>
+      <Name value="BanditCallTheGang"/>
+      <DLLName value="BanditCallTheGang.dll"/>
+      <SubModuleClassType value="BanditCallTheGang.SubModule"/>
+      <Tags>
+        <Tag key="DedicatedServerType" value="none"/>
+        <Tag key="IsNoRenderModeElement" value="false"/>
+      </Tags>
+    </SubModule>
+  </SubModules>
+  <Xmls/>
+</Module>

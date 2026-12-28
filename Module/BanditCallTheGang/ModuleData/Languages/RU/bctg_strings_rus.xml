@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Русский" />
+  </tags>
+  <strings>
+    <string id="bctg_player_call" text="Ну давай, зови всех своих дружков в округе. Разберусь с вами со всеми разом!" />
+    <string id="bctg_att_yes" text="{?PLAYER.GENDER}Сама напросилась{?}Сам напросился{\?}! Братва, к оружию - все сюда![if:convo_angry][ib:aggressive]" />
+    <string id="bctg_att_no" text="Хех... Наших поблизости нет. Только мы." />
+    <string id="bctg_att_refuse" text="Я свистнул, а никто не идёт... Трусы! Ладно, значит, только мы." />
+    <string id="bctg_ultimatum" text="Значит, вас тут горстка. Сдавайтесь, или умрёте!" />
+    <string id="bctg_def_yes" text="Мало тебе нас? Будет больше! Братва, все сюда![if:convo_angry][ib:aggressive]" />
+    <string id="bctg_def_no" text="Нам для тебя подмога не нужна, сами управимся. Ну так что, платить будешь?" />
+    <string id="bctg_def_refuse" text="Тьфу, братва не придёт. Сами с тобой управимся. Ну так что, платить будешь?" />
+    <string id="bctg_msg_coming" text="На подмогу бандитам бегут отряды: {PARTIES} ({MEN} чел.)!" />
+    <string id="bctg_loaded" text="Call The Gang {VERSION} загружен" />
+    <string id="bctg_mcm_group" text="Основные" />
+    <string id="bctg_mcm_enabled" text="Реплика «Зови братков»" />
+    <string id="bctg_mcm_enabled_hint" text="Добавляет в разговор с бандитами на карте реплику «Ну давай, зови всех своих дружков...». По умолчанию: вкл." />
+    <string id="bctg_mcm_all" text="Звать бандитов всех фракций" />
+    <string id="bctg_mcm_all_hint" text="Вкл: придут разбойники, лесные, горные, степные и пустынные бандиты, морские налётчики и дезертиры. Выкл: только бандиты той же фракции, что и твои собеседники. По умолчанию: вкл." />
+    <string id="bctg_mcm_parties" text="Сколько банд может прийти" />
+    <string id="bctg_mcm_parties_hint" text="Сколько ближайших бандитских отрядов может вступить в один бой (сначала ближайшие). От 1 до 20. По умолчанию: 10." />
+    <string id="bctg_mcm_radius" text="Радиус сбора (× дальность обзора)" />
+    <string id="bctg_mcm_radius_hint" text="Как далеко слышен зов. 1.0 = сколько видит твой отряд на карте, 0.5 = вдвое меньше, 3.0 = втрое дальше. По умолчанию: 1.0." />
+    <string id="bctg_mcm_min" text="Минимальный размер банды (бойцов)" />
+    <string id="bctg_mcm_min_hint" text="Банды, в которых здоровых бойцов меньше этого числа, на зов не придут. 1 = приходят все. От 1 до 100. По умолчанию: 1." />
+    <string id="bctg_mcm_chance" text="Шанс, что банды придут (%)" />
+    <string id="bctg_mcm_chance_hint" text="Насколько вероятно, что на зов откликнутся. 100 = всегда. Если не повезёт, бандиты скажут, что никто не идёт. По умолчанию: 100." />
+    <string id="bctg_mcm_group_extra" text="Дополнительно" />
+    <string id="bctg_mcm_msg" text="Сообщение о подмоге" />
+    <string id="bctg_mcm_msg_hint" text="Показывает на экране, сколько банд и бойцов идёт на подмогу. По умолчанию: вкл." />
+    <string id="bctg_mcm_hide" text="Показывать реплику, только если есть кого звать" />
+    <string id="bctg_mcm_hide_hint" text="Вкл: реплика появляется, только когда рядом есть банды, которые могут прийти. Выкл: реплика есть всегда, а если звать некого, бандиты ответят, что их людей поблизости нет. По умолчанию: выкл." />
+    <string id="bctg_mcm_sea" text="Пираты на море (War Sails)" />
+    <string id="bctg_mcm_sea_hint" text="Нужно DLC War Sails. Когда встречаешь пиратов на море, ближайшие пиратские корабли вступают в морской бой. Выкл: на море реплики нет. По умолчанию: вкл." />
+  </strings>
+</base>
